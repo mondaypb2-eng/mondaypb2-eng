@@ -22,7 +22,7 @@
 ### 🎬 Try it live · ลองใช้ได้ทันที
 <a href="https://mondaypb2-eng.github.io/focusflow/"><img src="https://raw.githubusercontent.com/mondaypb2-eng/focusflow/main/docs/demo.gif" alt="FocusFlow demo" width="720"/></a>
 
-**[FocusFlow](https://mondaypb2-eng.github.io/focusflow/)**: open it in the browser, no install or sign-up · เปิดในเบราว์เซอร์ได้เลย ไม่ต้องติดตั้งหรือสมัครสมาชิก
+[![CI](https://github.com/mondaypb2-eng/focusflow/actions/workflows/deploy.yml/badge.svg)](https://github.com/mondaypb2-eng/focusflow/actions/workflows/deploy.yml) **[FocusFlow](https://mondaypb2-eng.github.io/focusflow/)**: open it in the browser, no install or sign-up · เปิดในเบราว์เซอร์ได้เลย ไม่ต้องติดตั้งหรือสมัครสมาชิก
 
 ### 🛠️ Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
